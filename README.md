@@ -1,4 +1,4 @@
-# Tycoon-firmy-technologicznej
+# Odkryj Mapę
 ## ⚠️ Warunki korzystania / Terms of Use
 Wszelkie prawa zastrzeżone. Możesz pobrać tę grę wyłącznie w celu zagrania w nią. 
 Zabrania się kopiowania, modyfikowania kodu źródłowego, dekompilacji oraz publikowania tej gry na innych stronach internetowych bez wyraźnej zgody autora.
